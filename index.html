@@ -1,23 +1,295 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Salt House Bahamas — Chef Harold Pinder. Bahamian Caribbean-fusion cuisine from Freeport, Grand Bahama. Private dinners, celebrations, and intentional island cooking."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap"
-      rel="stylesheet"
-    />
-    <title>Salt House Bahamas — Chef Harold Pinder</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salt House Bahamas — Chef Harold Pinder</title>
+  <meta name="description" content="Chef Harold Pinder of Salt House Bahamas. Bahamian Caribbean-fusion cuisine from Freeport, Grand Bahama: Pen to Plate II host chef, Charleston Wine + Food 2027, private dinners, events and restaurant consulting." />
+  <meta property="og:title" content="Salt House Bahamas — Chef Harold Pinder" />
+  <meta property="og:description" content="Bahamian cuisine, elevated. Host chef of Pen to Plate II (Jan 30, 2027) and representing The Bahamas at Charleston Wine + Food 2027." />
+  <meta property="og:image" content="https://www.salthousebahamas.kitchen/photos/hero-plate.jpg" />
+  <meta property="og:url" content="https://www.salthousebahamas.kitchen/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Marcellus&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__brand" href="#top">Salt House Bahamas</a>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#ventures">Ventures</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#follow">Follow</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="nav__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer">Menu</button>
+      <a class="nav__cta" href="#book">Book</a>
+    </div>
+  </header>
+  <nav class="nav__drawer" id="drawer" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#events">Events</a>
+    <a href="#ventures">Ventures</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#follow">Follow</a>
+    <a href="#book">Book Chef Harold</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__media" aria-hidden="true">
+        <img src="public/photos/hero-plate.jpg" alt="" width="2000" height="1333" fetchpriority="high" />
+        <div class="hero__veil"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__brand">Salt House Bahamas</p>
+        <h1 class="hero__headline">Bahamian cuisine, elevated</h1>
+        <p class="hero__lede">Chef Harold Pinder, a son of the salt from Freeport, Grand Bahama. Caribbean-fusion cooking for private tables, festival stages and the spirit of the islands on every plate.</p>
+        <div class="hero__next">
+          <a href="#pen-to-plate"><b>Jan 30, 2027</b><span>Host Chef · Pen to Plate II, Grand Bahama</span></a>
+          <a href="#charleston"><b>Mar 5, 2027</b><span>Street Eats · Charleston Wine + Food Festival</span></a>
+        </div>
+        <div class="actions">
+          <a class="btn btn--solid" href="#events">Upcoming events</a>
+          <a class="btn btn--ghost" href="#book">Book Chef Harold</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <ul>
+        <li>Representing The Bahamas at Charleston Wine + Food 2027</li>
+        <li>Host Chef, Pen to Plate II</li>
+        <li>The Galley: Best Fine Dining, Poinciana Best of The Bahamas 2026</li>
+        <li>Baha Mar culinary stage, 2026</li>
+      </ul>
+    </div>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about__portrait">
+        <img src="public/photos/about-plating.jpg" alt="Chef Harold Pinder plating small bites at an outdoor dinner" width="1400" height="933" loading="lazy" />
+      </div>
+      <div>
+        <span class="label">About Chef Harold</span>
+        <h2 class="title" id="about-title">The story of the islands, on the plate</h2>
+        <p class="text">Born and raised on Grand Bahama, Chef Harold Pinder brings more than a decade of culinary work across the Caribbean and beyond, from training alongside a world-renowned chef in Iceland to representing Bahamian cuisine on international stages.</p>
+        <p class="text">His cooking is Caribbean-fusion with a nose-to-tail philosophy, built on what this island grows and catches: pork and produce from Berkshire Bahamas Farms, local fish and conch, and flavors he grew up with. His kitchen at The Galley in Freeport was named Best Fine Dining Restaurant in Poinciana Magazine's 2026 Best of The Bahamas awards.</p>
+        <p class="text">Today he runs Bunappetit Bahamas, home to Salt House Bahamas and his restaurant consulting work, along with Bunappetit Burgers in Freeport. His mission is simple: to become a defining culinary voice from The Bahamas, and to carry Grand Bahama to tables around the world.</p>
+        <dl class="meta">
+          <div><dt>Based in</dt><dd>Freeport, Grand Bahama</dd></div>
+          <div><dt>Cuisine</dt><dd>Caribbean-fusion, nose to tail</dd></div>
+          <div><dt>Company</dt><dd>Bunappetit Bahamas</dd></div>
+        </dl>
+        <blockquote class="quote">“Harold has been doing the work, and I’ve had the opportunity to watch him grow, show up and continue developing his own voice. This is Harold’s time, and I’m proud that he is carrying Grand Bahama with him.”
+          <cite>Chef Simeon Hall Jr., on Charleston Wine + Food 2027</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="events" id="events" aria-labelledby="events-title">
+      <div class="section">
+        <span class="label">Events</span>
+        <h2 class="title" id="events-title">Where to taste it next</h2>
+        <p class="text">From a farm in Freeport to the streets of Charleston, these are the tables Chef Harold is cooking at this season.</p>
+
+        <div class="event-list">
+          <article class="event" id="pen-to-plate">
+            <div class="event__head">
+              <div class="date"><small>JAN</small><strong>30</strong><small>2027</small></div>
+              <div>
+                <p class="event__role">Culinary Lead &amp; Host Chef</p>
+                <h3>Pen to Plate II</h3>
+              </div>
+            </div>
+            <div class="event__body">
+              <ul class="event__facts">
+                <li><b>When:</b> Saturday, January 30, 2027, 7 to 11 pm (doors 6:45 pm)</li>
+                <li><b>Where:</b> Berkshire Bahamas Farms, Pine Ridge Agricultural Estates, Freeport, Grand Bahama</li>
+                <li><b>Tickets:</b> $225 plus tax, on Eventbrite</li>
+              </ul>
+              <p>An intimate, chef-driven farm-to-table evening in a real farm setting. Farmers, chefs and mixologists come together to cook from the farm, the sea and our islands, and to show what Grand Bahama can do when we build together.</p>
+              <ul class="lineup" aria-label="Lineup">
+                <li class="me">Chef Harold Pinder, Host Chef</li>
+                <li>Terrance Roberts III, Host Farmer</li>
+                <li>Chef Simeon Hall Jr., Event Founder</li>
+                <li>Chef Jasmine “Roxy” Roxbury</li>
+                <li>Chef Garrette Bowe</li>
+                <li>Chef Ambrose Pinder</li>
+                <li>Chef Antonio Williams</li>
+                <li>Pastry Chef Breah Spence</li>
+                <li>Marv “Mr. Mix” Cunningham, Mixologist</li>
+              </ul>
+              <div class="actions">
+                <a class="btn btn--solid" id="ptp-tickets" href="https://www.eventbrite.com/e/pen-to-plate-ii-tickets-2004467556420" target="_blank" rel="noopener">Get tickets</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event" id="charleston">
+            <div class="event__head">
+              <div class="date"><small>MAR</small><strong>3–7</strong><small>2027</small></div>
+              <div>
+                <p class="event__role">Featured Chef · Representing The Bahamas</p>
+                <h3>Charleston Wine + Food Festival</h3>
+              </div>
+            </div>
+            <div class="event__body">
+              <ul class="event__facts">
+                <li><b>Cooking at:</b> Street Eats, Friday, March 5, 2027, 7:30 to 10 pm</li>
+                <li><b>Festival:</b> Wednesday, March 3 to Sunday, March 7, 2027, Charleston, South Carolina</li>
+                <li><b>Tickets:</b> on sale now through the festival</li>
+              </ul>
+              <p>Chef Harold joins the 21st Charleston Wine + Food alongside fellow Bahamian chef Simeon Hall Jr., bringing Grand Bahama's flavors to an international audience. The festival's programming celebrates the historic ties between Bahamian and Gullah Geechee foodways.</p>
+              <div class="actions">
+                <a class="btn btn--solid" href="https://chswf.org/participants/harold-pinder/" target="_blank" rel="noopener">Chef Harold's festival page</a>
+                <a class="btn btn--ghost" href="https://chswf.org/" target="_blank" rel="noopener">All festival tickets</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="past">
+          <h3>Recent highlights</h3>
+          <ul class="timeline">
+            <li><time datetime="2026-11-29">Nov 29, 2026</time><div><strong>Wing Fest · Berkshire Bahamas Farms</strong><p>Four signature wings, including Guava Benny and Mango Curry Goat Pepper, alongside island seafood plates.</p></div></li>
+            <li><time datetime="2026-11-21">Nov 21, 2026</time><div><strong>Pepper sauce workshop · Mary Star Junior Council</strong><p>A hands-on kitchen session with young cooks, making two island sauces: Junkanoo Jam and Sweet Island Heat.</p></div></li>
+            <li><time datetime="2026-11-14">Nov 14, 2026</time><div><strong>Taste of Grand Bahama Island</strong><p>Cooking among the chefs building Grand Bahama's culinary event scene.</p></div></li>
+            <li><time datetime="2026-10-24">Oct 24–25, 2026</time><div><strong>Baha Mar, Nassau</strong><p>“Conchversations: An Archipelago of Flavours,” a demo of four island-style conch salads, and a Sunset Beach BBQ where Bahamian fish fry met backyard barbecue.</p></div></li>
+            <li><time datetime="2026">2026</time><div><strong>Best Fine Dining · Poinciana Best of The Bahamas</strong><p>The Galley in Freeport, with Chef Harold as Executive Chef, took the fine dining award.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ventures" aria-labelledby="ventures-title">
+      <span class="label">Ventures</span>
+      <h2 class="title" id="ventures-title">One chef, a few kitchens</h2>
+      <p class="text">Different tables, one philosophy running through all of them: Peace &amp; Flava.</p>
+      <div class="venture-grid">
+        <article class="venture">
+          <span class="venture__tag">Private dining &amp; events</span>
+          <h3>Salt House Bahamas</h3>
+          <p>Chef Harold's private table. Multi-course dinners in your home, celebrations, retreats and chef-led events, written around local catch and island produce.</p>
+          <a class="more" href="#book">Plan an evening</a>
+        </article>
+        <article class="venture">
+          <span class="venture__tag">Freeport, Grand Bahama</span>
+          <h3>Bunappetit Burgers</h3>
+          <p>Where it started: bold burgers that grew, plate by plate, into a Freeport community favorite. Savor the flavor.</p>
+          <a class="more" href="https://www.instagram.com/bunappetit_burgers/" target="_blank" rel="noopener">@bunappetit_burgers</a>
+        </article>
+        <article class="venture">
+          <span class="venture__tag">Restaurant &amp; hospitality consulting</span>
+          <h3>Bunappetit Bahamas Consulting</h3>
+          <ul>
+            <li>Menu development and recipe costing</li>
+            <li>Kitchen design and setup</li>
+            <li>Pre-opening support for new concepts</li>
+            <li>Kitchen and service team training</li>
+          </ul>
+          <a class="more" href="#book" data-service="consulting">Talk about your restaurant</a>
+        </article>
+        <article class="venture">
+          <span class="venture__tag">Festivals, collaborations &amp; community</span>
+          <h3>Events with Chef Harold</h3>
+          <p>Festival appearances, guest chef dinners, cooking demos, brand partnerships and community workshops. If you are building something that celebrates Bahamian food, he wants to hear about it.</p>
+          <a class="more" href="#book" data-service="event">Invite Chef Harold</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="offerings" aria-labelledby="offerings-title">
+      <div class="section">
+        <span class="label">Private dining</span>
+        <h2 class="title" id="offerings-title">How we can cook together</h2>
+        <p class="text">Pick a format that fits the night. Every booking starts with a short conversation and a menu written for you.</p>
+        <ul class="offer-list" id="offer-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <span class="label">Gallery</span>
+      <h2 class="title" id="gallery-title">From the islands to the table</h2>
+      <p class="text">Beachside service, private gatherings and plates rooted in Bahamian flavor, captured in Freeport and beyond.</p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="follow" id="follow" aria-labelledby="follow-title">
+      <div class="section">
+        <div>
+          <h2 class="title" id="follow-title">Follow the kitchen</h2>
+          <p>Event days, new plates and behind-the-scenes from Grand Bahama to Charleston.</p>
+        </div>
+        <div class="handles">
+          <a class="handle" href="https://www.instagram.com/haroldcooks91/" target="_blank" rel="noopener">Instagram <span>@haroldcooks91</span></a>
+          <a class="handle" href="https://www.tiktok.com/@haroldcooks91" target="_blank" rel="noopener">TikTok <span>@haroldcooks91</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach" aria-labelledby="approach-title">
+      <span class="label">Approach</span>
+      <h2 class="title" id="approach-title">Simple from inquiry to last plate</h2>
+      <p class="text">No complicated packages, just a clear path from first note to a finished evening.</p>
+      <div class="approach-grid" id="approach-grid"></div>
+    </section>
+
+    <section class="section booking" id="book" aria-labelledby="book-title">
+      <div>
+        <span class="label">Book</span>
+        <h2 class="title" id="book-title">Tell me about the night</h2>
+        <p class="text">Private dinner, event, collaboration or consulting: share a few details and Chef Harold will follow up with availability and next steps.</p>
+        <div class="contact-lines">
+          <a href="mailto:chefharoldpinder@gmail.com">chefharoldpinder@gmail.com</a>
+          <a href="https://www.instagram.com/haroldcooks91/" target="_blank" rel="noopener">DM @haroldcooks91 on Instagram</a>
+        </div>
+      </div>
+      <form class="form" id="book-form">
+        <label>Name<input id="f-name" name="name" type="text" required autocomplete="name" /></label>
+        <label>Email<input id="f-email" name="email" type="email" required autocomplete="email" /></label>
+        <label>Preferred date<input id="f-date" name="date" type="date" /></label>
+        <label>What are you planning?
+          <select id="f-service" name="service">
+            <option value="Private dinner">Private dinner</option>
+            <option value="Celebration">Celebration</option>
+            <option value="Weekly meals">Weekly meals</option>
+            <option value="Cooking session">Cooking session</option>
+            <option value="Event or festival collaboration" data-key="event">Event or festival collaboration</option>
+            <option value="Restaurant consulting" data-key="consulting">Restaurant consulting</option>
+            <option value="Pen to Plate II tickets" data-key="tickets">Pen to Plate II tickets</option>
+            <option value="Media or press">Media or press</option>
+          </select>
+        </label>
+        <label class="full">Tell me about it
+          <textarea id="f-message" name="message" required placeholder="Guests, location, preferences, dietary notes, kitchen details"></textarea>
+        </label>
+        <button class="btn btn--forest" type="submit">Send request</button>
+        <p class="form__note">This opens your email app with your request ready to send to chefharoldpinder@gmail.com.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section">
+      <div>
+        <p class="footer__brand">Salt House Bahamas</p>
+        <p class="footer__sign">Peace &amp; Flava!</p>
+        <small>Chef Harold Pinder · Freeport, Grand Bahama · A Bunappetit Bahamas company</small>
+      </div>
+      <div class="footer__links">
+        <a href="mailto:chefharoldpinder@gmail.com">chefharoldpinder@gmail.com</a>
+        <a href="https://www.instagram.com/haroldcooks91/" target="_blank" rel="noopener">Instagram @haroldcooks91</a>
+        <a href="https://www.tiktok.com/@haroldcooks91" target="_blank" rel="noopener">TikTok @haroldcooks91</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
 </html>
